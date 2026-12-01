@@ -8,7 +8,7 @@ PROGRAMS := $(SOURCES:.pas=)
 BINARIES := $(PROGRAMS:%=$(BUILD_DIR)/%)
 LIB_SOURCES := $(wildcard $(LIB_DIR)/*.pas)
 
-FPCFLAGS := -Mobjfpc -Fu$(LIB_DIR) -O2
+FPCFLAGS := -Mobjfpc -Fu$(LIB_DIR) -gl
 
 .DEFAULT_GOAL := all
 

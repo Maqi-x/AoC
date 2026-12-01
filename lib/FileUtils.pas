@@ -20,7 +20,7 @@ begin
     while not Eof(TheFile) do
     begin
         Readln(TheFile, Line);
-        Result := Result + Line;
+        Result := Result + Line + LineEnding;
     end;
 
     Close(TheFile);
